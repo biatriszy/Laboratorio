@@ -1,3 +1,3 @@
-# Olá, Mundo!
+# Laboratório.cpp
 
-Meu primeiro repositório. Aqui vou registrar meu aprendizado e evolução na linguagem C++ , começando pelos comandos mais básicos e avançando gradualmente para os conceitos intermediários e avançados. 
+Projetos em C++ voltados para Programação Orientada a Objetos e cibersegurança, desenvolvidos para prática e aprendizado. 
