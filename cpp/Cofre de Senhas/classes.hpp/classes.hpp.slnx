@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="classes.hpp.vcxproj" Id="fba9a64f-0e13-4f41-9742-dfcee3ced208" />
-</Solution>
