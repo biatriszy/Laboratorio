@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{9cd40d57-732a-49d0-8a30-c2276e8e3835}</ProjectGuid>
-    <RootNamespace>cofredesenhas</RootNamespace>
+    <ProjectGuid>{90f52d0a-b158-49fa-933a-528da5038cf8}</ProjectGuid>
+    <RootNamespace>objetoscpp</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -139,7 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="cofredesenhas.cpp" />
+    <ClCompile Include="objetos.cpp.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
