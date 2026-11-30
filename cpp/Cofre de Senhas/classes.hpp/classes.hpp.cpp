@@ -7,6 +7,7 @@
 class credenciais1 {
 	public
 
+
 		std::string servico;
 	    std::string usuario;
 	    std::string senha;

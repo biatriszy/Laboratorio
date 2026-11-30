@@ -4,13 +4,17 @@
 #include "classes.hpp"
 
 int main() {
+    Credencial credencial1;
 
-	using namespace std;
+    credencial1.servico = "Instagram";
+    credencial1.usuario = "biatriz@email.com";
+    credencial1.senha = "SenhaForte123";
 
-	cref 
+    std::cout << credencial1.servico << std::endl;
+    std::cout << credencial1.usuario << std::endl;
+    std::cout << credencial1.senha << std::endl;
 
-
+    return 0;
 }
-
 
 
