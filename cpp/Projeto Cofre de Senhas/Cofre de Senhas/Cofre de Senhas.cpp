@@ -1,2 +1,0 @@
-// Cofre de Senhas
-
