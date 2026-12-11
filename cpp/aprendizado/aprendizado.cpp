@@ -47,9 +47,9 @@ void menu() {
 	return;
 }
 
-int main() {
+void variaveis() {
 
-	using namespace std;
+	/*using namespace std;
 	SetConsoleOutputCP(CP_UTF8);
 
 	int idade = 18;
@@ -95,10 +95,52 @@ int main() {
 	cout << sizeof(unsigned int) << endl;
 	cout << sizeof(long) << endl;
 	cout << sizeof(unsigned long) << endl;
+	*/
+
+
+	return;
+};
+
+int main() {
+
+	using namespace std;
+	SetConsoleOutputCP(CP_UTF8);
+
+	// soma
+
+	cout << 21 + 78 << endl;
+
+	// ou
+
+	int valor1 = 21, valor2 = 78;
+	cout << valor1 + valor2 << endl;
+	cout << endl;
+
+	// subtração
+
+	cout << 10 - 5 << endl;
+
+	int valor3 = 10, valor4 = 5;
+	cout << valor3 - valor4 << endl;
+
+
 
 
 	return 0;
 };
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
