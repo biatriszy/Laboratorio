@@ -1,3 +1,3 @@
 # Laboratório.cpp
 
-Projetos em C++ voltados para Programação Orientada a Objetos e cibersegurança, desenvolvidos para prática e aprendizado. 
+Espaço onde eu coloco em prática meu aprendizado em C++ e exploro algumas ideias. 
