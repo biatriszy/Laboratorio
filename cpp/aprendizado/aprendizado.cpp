@@ -66,7 +66,35 @@ int main() {
 	cout << "valor: " << valor << endl;
 	cout << "verdade em C++ é: " << verdade << "\ne falso é: " << falso << endl;
 
+	cout << "tamanho de int é: " << sizeof(int) << " bytes" << endl;
+	cout << "tamanho de bool é: " << sizeof(bool) << " bytes" << endl;
+	cout << "tamanho de string é: " << sizeof(string) << " bytes" << endl;
+	cout << "tamanho de double é: " << sizeof(double) << " bytes" << endl;
+	cout << "tamanho de float é: " << sizeof(float) << " bytes" << endl;
+	cout << "tamanho de char é: " << sizeof(char) << " bytes" << endl;
 
+
+	short varint2;
+	long varint1;
+	unsigned varint3;
+
+	cout << endl;
+	cout << "para programas que necessitam economizar o máximo de memória possível, é interessante usar 'short' invés de 'int'. Fica: short variavel.\n";
+	cout << "Um short usa: " << sizeof(short) << " bytes de memória." << endl;
+	cout << endl;
+	cout << "Para um programa em que existe o máximo de precisão numérica possível, economizar espaço na memória pra isso não é necessário.\n";
+	cout << "Para isso, utilizamos a variável de int 'long'. Essa variável trabalha com um grande volume de números, ela usa: " << sizeof(long) << " bytes de memória." << endl;
+	cout << endl;
+	cout << "Para programas em que não vai trabalhar com números negativos, é interessante usar a variável de int 'unsigned'. Esta variável utiliza: " << sizeof(unsigned) << " bytes de memória.\n";
+	cout << endl;
+
+	cout << sizeof(long) << endl;
+	cout << sizeof(short) << endl;
+	cout << sizeof(unsigned short) << endl;
+	cout << sizeof(int) << endl;
+	cout << sizeof(unsigned int) << endl;
+	cout << sizeof(long) << endl;
+	cout << sizeof(unsigned long) << endl;
 
 
 	return 0;
