@@ -129,6 +129,57 @@ int main() {
 	return 0;
 };
 
+void revisao() {
+
+	using namespace std;
+	SetConsoleOutputCP(CP_UTF8);
+
+	cout << "quebra de linha 1\n";
+	cout << "quebra de linha 2" << endl;
+	cout << "visualização de espaço da variável " << sizeof(int);
+	cout << "visualização de espaço da variável " << sizeof(unsigned);
+	cout << "visualização de espaço da variável " << sizeof(unsigned int);
+	cout << "visualização de espaço da variável " << sizeof(long);
+	cout << "visualização de espaço da variável " << sizeof(short);
+	cout << "visualização de espaço da variável " << sizeof(int long);
+	cout << "visualização de espaço da variável " << sizeof(char);
+	cout << "visualização de espaço da variável " << sizeof(string);
+	cout << "visualização de espaço da variável " << sizeof(bool);
+	cout << "visualização de espaço da variável " << sizeof(float);
+	cout << "visualização de espaço da variável " << sizeof(double);
+
+	int P = 15;
+    char Z;
+	double N = 5.7;
+	float H = 5.47;
+	bool verdade = true;
+	bool falso = false;
+	
+
+	int A, B;
+	A = 5, B = 4;
+
+	cout << A + B;
+	cout << 5 + 4;
+
+	int C, D, E;
+	C = 5, D = 4, E = A + B;
+
+	cout << E;
+
+	int a, b;
+	a = 5, b = 2;
+
+	cout << a - b;
+	cout << 5 - 2;
+
+	int c, d, e;
+	c = 5, d = 2, e = c - d;
+
+	cout << e;
+
+};
+
 
 
 
